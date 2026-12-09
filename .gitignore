@@ -1,0 +1,33 @@
+# Data and outputs
+data/
+results/
+outputs/
+logs/
+checkpoints/
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.svs
+*.ndpi
+*.tiff
+*.csv
+*.tsv
+*.parquet
+
+# Python / OS / IDE
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+'TCGA-RPPA-pancan-clean (1).txt'
+TCGA-RPPA-pancan-clean (1).txt
+abmil_data_*/
+abmil_runs/
+wsi_rppa_match/
+_archive/
+paper_report/
+encoders/
+scripts/
+envs/
