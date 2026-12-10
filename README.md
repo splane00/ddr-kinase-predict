@@ -1,5 +1,5 @@
 # Deep Learning Prediction of DNA Damage Response Protein Signaling from H&E Histopathology
-[https://www.biorxiv.org/content/10.64898/2026.11.17.766760v1]  
+[Preprint](https://www.biorxiv.org/content/10.64898/2026.11.17.766760v1)   
 **Author:** Samantha Lane (M.S. Bioinformatics, Johns Hopkins University)  
 **Advisor:** Dr. Ying Zou (Department of Pathology, Johns Hopkins School of Medicine)
 
